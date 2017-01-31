@@ -5,3 +5,11 @@ This includes changes made to Liquid Church Functionality plugin which will in t
     * If an oembed video is added to a message that is already associated with another message, warn the user that they may be creating a duplicate message.
     * Added a Resource Language dropdown option to Additional Resources.
     * Under plugin options one can now set the list of options for Display Name and for Resource Language
+* Options
+    * Individual Message View
+         * Checklist allows one to select which message fields display on front end (e.g., sermon image, title, speakers, series, date, etc.).
+         * Added option to enable/disable the title being displayed over the message featured image for related messages.
+         * Added ability to choose how image handles transitions: without overlay, transitions to overlay on hover; with overlay, transitions to no overlay on hover; no overlay
+    * Social Options
+         * One can now enable/disable social share.
+         * Allows for insertion of AddThis Script to handle social sharing.
