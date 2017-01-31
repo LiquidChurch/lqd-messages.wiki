@@ -1,4 +1,4 @@
-# 0.9.0 - Changes Since Forking from GC-Sermons (0.1.6)
+# 0.9.0 - Changes Since Fork from GC-Sermons (0.1.6)
 This includes changes made to Liquid Church Functionality plugin which will in the near future be integrated into this plugin.
 * Adding Sermon
     * Show the most recent sermon series, speakers, and tags as expanded by default.
