@@ -18,3 +18,22 @@ These are unique functions to the Liquid Messages plugin. This does not include 
 * gc_search_get_previous_results_link = Gets previous search results page link when using search widget.
 * gc__get_arg = Helper function for getting $E_GET values w/optional default value.
 * gc_sermons = Wraps GC_Sermons_Plugin::get_instance(), essentially grabs the GC_Sermons_plugin object and returns it.
+* check_sermon_duplicate_video = Checks if there is a duplicate post with the same video meta url.
+* remove_default_boxes_for_sermons = Removes default excerpt/featured image metaboxes for Messages.
+* featured_image_fallback_to_series_image = Uses the series image if a message image is not set.
+* save_future_as_published = When scheduled message is saved, changes status to publish, allowing future-date messages to show on front-end.
+* label_coming_soon
+* fields = Add custom fields to the CPT.
+* columns = Registers admin columns to display.
+* columns_display = Displays admin columns.
+* columns_sortable = Enables sorting custom columns.
+* colums_sort_func = Sort functionality for custom columns.
+* admin_column_css = Outputs the CSS for custom admin columns.
+* most_recent_with_video = Returns most recent message w/video media.
+* most_recent = Returns the most recent message.
+* most_recent_with_media = Returns the most recent message with media.
+* most_recent_with_audio = Returns the most recent message with audio.
+* get = Returns a specific message.
+* get_many = Retrieves multiple messages.
+* most_recent_with_taxonomy = Returns most recent message with terms in specified taxonomy.
+* find_sermon_with_taxonomy = Searches for messages which have terms in a given taxonomy, excludes previous tries.
