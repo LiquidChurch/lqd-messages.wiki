@@ -17,3 +17,4 @@ These are unique functions to the Liquid Messages plugin. This does not include 
 * gc_search_get_next_results_link = Gets next search results page link when using search widget.
 * gc_search_get_previous_results_link = Gets previous search results page link when using search widget.
 * gc__get_arg = Helper function for getting $E_GET values w/optional default value.
+* gc_sermons = Wraps GC_Sermons_Plugin::get_instance(), essentially grabs the GC_Sermons_plugin object and returns it.
