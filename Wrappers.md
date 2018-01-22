@@ -11,3 +11,4 @@
 * topics = get_the_terms
 * tags = get_the_terms
 * get_meta = get_post_meta
+* get_excerpt = get_post_field
