@@ -10,3 +10,14 @@ For Message Posts:
 * Single Speaker Term = $speaker
 * Topic Terms = $topics
 * Tag Terms = $tags
+* Plugin Version = VERSION
+* Plugin Directory URL = $url
+* Plugin Directory Path = $path
+* plugin Basename = $basename
+* Singleton of Plugin = $single_instance
+* Plugin Requirements = $requirements
+* Missed Requirements = $missed_requirements
+* Instance of GCS_Sermons = $sermons
+* Instance of GCS_Taxonomies = $taxonomies
+* instance of GCS_Shortcodes = $shortcodes
+* Instance of GCS_Async = $async
