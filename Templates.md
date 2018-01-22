@@ -1,0 +1,15 @@
+* list-item-series.php
+* list-item-sermon.php
+* nav.php
+* play-button-shortcode-modal-videos.php
+* play-button-shortcode-not-found.php
+* play-button-shortcode.php
+* related-links.php
+* search-query_error.php
+* searchform-xhtml.php
+* searchform.php
+* series-list.php
+* sermon-search-results.php
+* sermon-speaker-info-old.php
+* sermon-speaker-info.php
+* sermons-list.php
