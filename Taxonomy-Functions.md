@@ -19,9 +19,20 @@ These functions are found in \includes\taxonomies
   - trigger_cache_flush = Hooks into wp_async_set_sermon_terms action which is triggered when a message post is saved.
   - get_terms = Wrapper for 'get_terms' to account for changes in WP 4.5 where taxonomy is expected as part of the args.
   - __get = Magic getter for terms object.
-* class-topic
+* class-topic.php
   - __construct = Register Taxonomy.
   - hooks = Initiate our hooks (currently there are none).
-* class-taxonomies
+* class-taxonomies.php
   - __construct = Constructor.
   - __get = Magic getter for our taxonomy object.
+* class-tag.php
+  - __construct = Registers tag taxonomy.
+  - hooks = Initiate our hooks (currently there are none).
+* class-speaker.php
+  - __construct = Register speaker taxonomy.
+  - hooks = Initiate hooks, currently cmb2_admin_init.
+  - fields = Add custom fields to the CPT.
+  - extra_term_data = Sets extra term data on the  sermons term object.
+  - augment_speaker_info = Takes a user ID and augments a speaker message object with user data if a related user exists.
+  - maybe_use_avatar
+  - augment_speaker_info_with_staff_info = Takes a staff member post ID and augments a speaker term object with staff data.
