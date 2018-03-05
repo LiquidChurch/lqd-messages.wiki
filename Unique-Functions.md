@@ -8,6 +8,9 @@ These are unique functions to the Liquid Messages plugin. This does not include 
   - is_array_empty = Checks if an array is empty.
   - gc_get_sermon_video_player = Returns the message video attached to a specific message post.
   - gc_get_sermon_audio_player = Returns the audio message attached to a specific message post.!
+  - gc_search_get_next_results_link = Gets the next search results page link which is used with the search widget.
+  - gc_search_get_previous_results_link = Gets the previous search results page link which is used with the search widget.
+  - gc__get_arg = A helper function for getting $_GET values with an optional default value.
 
 !We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
 !!We may also look at deprecating this functionality since we use Additional Resources.
@@ -22,7 +25,6 @@ These are unique functions to the Liquid Messages plugin. This does not include 
 * init_taxonomy = Initiates the taxonomy.
 * gc_search_get_next_results_link = Gets next search results page link when using search widget.
 * gc_search_get_previous_results_link = Gets previous search results page link when using search widget.
-* gc__get_arg = Helper function for getting $E_GET values w/optional default value.
 * gc_sermons = Wraps GC_Sermons_Plugin::get_instance(), essentially grabs the GC_Sermons_plugin object and returns it.
 * check_sermon_duplicate_video = Checks if there is a duplicate post with the same video meta url.
 * remove_default_boxes_for_sermons = Removes default excerpt/featured image metaboxes for Messages.
