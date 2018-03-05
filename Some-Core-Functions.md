@@ -54,6 +54,38 @@ These are unique functions to the Liquid Messages plugin. This does not include 
   - get_many = Retrieves multiple messages.
   - most_recent_with_taxonomy = Returns most recent message with terms in specified taxonomy.
   - find_sermon_with_taxonomy = Searches for messages which have terms in a given taxonomy, excludes previous tries.
+* includes\class-async.php
+  - __construct = Constructor.
+  - prepare_data = Prepare data for the asynchronous request.
+  - run_action = Run the async task action.
+* includes\class-sermon-post.php
+  - __construct = Constructor
+  - init_media = Initiate the video/audio media object.
+  - add_media_type = Add media info to the media array for $type
+  - get_video_player = Wrapper for wp_oembed_get/wp_video_shortcode.
+  - get_audio_player = Wrapper for wp_audio_shortcode.
+  - permalink = Wrapper for get_permalink.
+  - loop_excerpt = Wrapper for the_excerpt.
+  - featured_image = Wrapper for get_the_post_thumbnail which stores the results to the object.
+  - featured_image_id = Wrapper for get_post_thumbnail_id.
+  - series_image = Get the series image.
+  - get_speakers = Get all speakers for this message.
+  - get_speaker = Get a single speaker for this message.
+  - get_series = Get a single series for this message.
+  - get_scriptures = Get scripture for this message.
+  - get_others_in_series = Get other messages in the same series.
+  - get_others_by_speaker = Get other messages by same speaker.
+  - series = Wrapper for get_the_terms for the series taxonomy.
+  - scripture = Wrapper for get_the_terms for the scripture taxonomy.
+  - speakers = Wrapper for get_the_terms for the speaker taxonomy.
+  - topics = Wrapper for get_the_terms for the topic taxonomy.
+  - tags = Wrapper for get_the_terms for the tag taxonomy.
+  - init_taxonomy = Initiate the taxonomy passed in.
+  - get_meta = Wrapper for get_post_meta.
+  - __get = Magic getter for our object.
+  - __isset = Magic isset checker for our object.
+  - translate_property = Allow some variations on the object __getter
+* includes\class-style-loader.php
 
 !We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
 !!We may also look at deprecating this functionality since we use Additional Resources.
