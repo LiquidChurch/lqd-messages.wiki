@@ -34,37 +34,26 @@ These are unique functions to the Liquid Messages plugin. This does not include 
   - hooks = Initiates our hooks, in this case: cmb2_admin_init, cmb2_override_excerpt_meta_value, cmb2_override_excerpt_meta_save, and admin_init
     - It also applies the gc_do_sermon_series_fallback_image filter and the gc_display_future_sermsons filter (sp), the latter allows future posts to be displayed.
   - admin_hooks = Adds in dbx_post_advanced/remove_default_boxes_for_sermons, manage_edit-{$this->post_type()}_columns, manage_edit-{$this->post_type()}_sortable_columns, posts_clauses/columns_sort_func, wp_ajax_check_sermon_duplicate_video/check_sermon_duplicate_video, wp_ajax_nopriv_check_sermon_duplicate_video/check_sermon_duplicate_video.
+  - check_sermon_duplicate_video = Checks if there is a duplicate post with the same video meta url.
+  - remove_default_boxes_for_sermons = Removes default excerpt/featured image metaboxes for Messages.
+  - featured_image_fallback_to_series_image = Uses the series image if a message image is not set.
+  - save_future_as_published = When scheduled message is saved, changes status to publish, allowing future-date messages to show on front-end.
+  - label_coming_soon
+  - fields = Add custom fields to the CPT.
+  - get_excerpt = Gets the post excerpt field.
+  - columns - Registers admin columns to display.
+  - columns_display = Displays admin columns.
+  - columns_sortable = Enables sorting custom columns.
+  - columns_sort_func = Sort functionality for custom columns.
+  - admin_column_css = Outputs the CSS for custom admin columns.
+  - most_recent_with_video = Returns most recent message w/video media.
+  - most_recent = Returns the most recent message.
+  - most_recent_with_media = Returns the most recent message with media.
+  - most_recent_with_audio = Returns the most recent message with audio.
+  - get = Returns a specific message.
+  - get_many = Retrieves multiple messages.
+  - most_recent_with_taxonomy = Returns most recent message with terms in specified taxonomy.
+  - find_sermon_with_taxonomy = Searches for messages which have terms in a given taxonomy, excludes previous tries.
 
 !We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
 !!We may also look at deprecating this functionality since we use Additional Resources.
-
-* series_image = Get the series image.
-* get_speakers = Get all speakers for this message.
-* get_speaker = Get single speaker for message.
-* get_series = Get single series for message.
-* get_scriptures = Get scriptures for this message.
-* get_others_in_series = Return other messages in series.
-* get_others_by_speaker = Return other messages by same speaker.
-* init_taxonomy = Initiates the taxonomy.
-* gc_search_get_next_results_link = Gets next search results page link when using search widget.
-* gc_search_get_previous_results_link = Gets previous search results page link when using search widget.
-* gc_sermons = Wraps GC_Sermons_Plugin::get_instance(), essentially grabs the GC_Sermons_plugin object and returns it.
-* check_sermon_duplicate_video = Checks if there is a duplicate post with the same video meta url.
-* remove_default_boxes_for_sermons = Removes default excerpt/featured image metaboxes for Messages.
-* featured_image_fallback_to_series_image = Uses the series image if a message image is not set.
-* save_future_as_published = When scheduled message is saved, changes status to publish, allowing future-date messages to show on front-end.
-* label_coming_soon
-* fields = Add custom fields to the CPT.
-* columns = Registers admin columns to display.
-* columns_display = Displays admin columns.
-* columns_sortable = Enables sorting custom columns.
-* colums_sort_func = Sort functionality for custom columns.
-* admin_column_css = Outputs the CSS for custom admin columns.
-* most_recent_with_video = Returns most recent message w/video media.
-* most_recent = Returns the most recent message.
-* most_recent_with_media = Returns the most recent message with media.
-* most_recent_with_audio = Returns the most recent message with audio.
-* get = Returns a specific message.
-* get_many = Retrieves multiple messages.
-* most_recent_with_taxonomy = Returns most recent message with terms in specified taxonomy.
-* find_sermon_with_taxonomy = Searches for messages which have terms in a given taxonomy, excludes previous tries.
