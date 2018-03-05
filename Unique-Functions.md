@@ -1,8 +1,11 @@
 These are unique functions to the Liquid Messages plugin. This does not include wrapper functions (functions that wrap built-in WP functionality under a different name).
 
 * functions.php
-  - gc_get_sermon_post = Get a specific message.
-  - 
+  - gc_get_sermon_post = Returns a specific message post.
+  - gc_get_sermon_series_info = Returns a specific series taxonomy item.
+  - gc_get_sermon_speaker_info = Returns a specific speaker taxonomy item.
+  - gc_get_sermon_related_links = Returns the links related to a specific message post.
+
 
 * series_image = Get the series image.
 * get_speakers = Get all speakers for this message.
