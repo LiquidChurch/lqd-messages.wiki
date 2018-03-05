@@ -1,5 +1,8 @@
 These are unique functions to the Liquid Messages plugin. This does not include wrapper functions (functions that wrap built-in WP functionality under a different name).
 
+* functions.php
+  * 
+
 * series_image = Get the series image.
 * get_speakers = Get all speakers for this message.
 * get_speaker = Get single speaker for message.
