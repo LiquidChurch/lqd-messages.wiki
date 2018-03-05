@@ -14,10 +14,21 @@ These are unique functions to the Liquid Messages plugin. This does not include 
 * gc-sermons.php
   - __construct = Sets up the plugin.
   - activate = Runs when the plugin is activated.
-  - get_instance = Creates an instance of the class or returns an existing instance.
+  - get_instance = Creates an instance of the class or returns an existing instance; but you should use gc_sermons instead (see below).
   - deactivate = Runs when the plugin is deactivated.
   - hooks = Adds hooks and filters. Specifically, it calls TGMPA if CMB2 or WDS_SHORTCODES is not loaded and if they are calls init.
   - plugin_classes = Attaches other plugin classes to the base plugin class: GCS_Sermons, GCS_Taxonomies, GCS_Async, GCS_Shortcodes.
+  - register_required_plugin = Registers CMB2 as being a required plugin with TGMPA.
+  - init = Init hooks, specifically to load the language file.
+  - __get = A magic getter for our object.
+  - gc_sermons = Grab and return the GC_Sermons_Plugin object, wraps GC_Sermons_plugin::get_instance().
+* includes\post-types\class-post-types-base.php (Abstract Class: GCS_Post_Types_Base which extends CPT_Core).
+  - __construct = Registers the CPT.
+  - filter_values
+  - post_type = Provides access to protected class properties.
+  - (abstract function) hooks = Initiate our hooks.
+  - new_cmb2 = Wrapper for new_cmb2_box.
+  - __get = Magic getter for our object.
 
 !We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
 !!We may also look at deprecating this functionality since we use Additional Resources.
