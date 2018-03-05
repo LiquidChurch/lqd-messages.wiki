@@ -99,3 +99,17 @@ These files are found in the \includes\shortcodes folder.
   - get_wrap_classes
 * shortcodes-search\class-shortcode.php = GCS_Shortcodes_Sermon_Search extends GCS_Shortcodes_Base
   - __construct
+* shortcodes-series\class-admin.php = GCSS_Series_Admin extends GCS_Shortcodes_Admin_Base.
+  - js_button_data
+  - fields
+* shortcodes-series\class-run.php = GCSS_Series_Run extends GCS_Shortcodes_Run_Base.
+  - __construct
+  - shortcode
+  - get_initial_query_args
+  - get_initial_query_args_if_year
+  - add_year_index_and_augment_terms
+  - get_term_data
+  - get_pagination
+  - get_wrap_classes
+* shortcodes-series\class-shortcode = GCS_Shortcode_Series extends GCS_Shortcodes_Base.
+  - __construct
