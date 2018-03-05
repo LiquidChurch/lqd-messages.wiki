@@ -11,6 +11,13 @@ These are unique functions to the Liquid Messages plugin. This does not include 
   - gc_search_get_next_results_link = Gets the next search results page link which is used with the search widget.
   - gc_search_get_previous_results_link = Gets the previous search results page link which is used with the search widget.
   - gc__get_arg = A helper function for getting $_GET values with an optional default value.
+* gc-sermons.php
+  - __construct = Sets up the plugin.
+  - activate = Runs when the plugin is activated.
+  - get_instance = Creates an instance of the class or returns an existing instance.
+  - deactivate = Runs when the plugin is deactivated.
+  - hooks = Adds hooks and filters. Specifically, it calls TGMPA if CMB2 or WDS_SHORTCODES is not loaded and if they are calls init.
+  - plugin_classes = Attaches other plugin classes to the base plugin class: GCS_Sermons, GCS_Taxonomies, GCS_Async, GCS_Shortcodes.
 
 !We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
 !!We may also look at deprecating this functionality since we use Additional Resources.
