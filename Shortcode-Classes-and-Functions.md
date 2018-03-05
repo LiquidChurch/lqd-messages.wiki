@@ -58,3 +58,44 @@ These files are found in the \includes\shortcodes folder.
   - map_sermon_args
   - get_pagination
   - get_wrap_classes
+* shortcodes-recent-speaker\class-admin.php = GCSS_Recent_Speaker_Admin extends GCSS_Recent_Admin_Base.
+  - js_button_data
+  - fields
+* shortcodes-recent-speaker\class-run.php = GCSS_Recent_Speaker_Run extends GCS_Shortcodes_Run_Base.
+  - shotcode = Shortcode Output, calls gc_get_sermon_speaker_info.
+* shortcodes-recent-speaker\class-shortcode.php = GCS_Shortcodes_Recent_Speaker extends GCS_Shortcodes_Base.
+  - __construct
+* shortcodes-related-links\class-shortcode.php = Multiple classes.
+  - GCS_Shortcodes_Related_Links extends GCS_Shortcodes_Base.
+     - __construct
+  - GCSS_Related_Links_Run extends GCS_Shortcodes_Run_Base.
+     - shortcode = Returns gc_get_sermon_related_links.
+  - GCSS_Related_Links_Admin extends GCSS_Recent_Admin_base.
+     - js_button_data
+     - fields
+* shortcodes-search\class-admin.php - GCS_Shortcodes_Sermon_Search_Admin extends GCSS_Recent_Admin_Base.
+  - __construct
+  - js_button_data
+  - fields
+* shortcodes-search\class-run.php - GCS_Shortcodes_Sermon_Search_Run extends GCS_Shortcodes_Run_Base.
+  - __construct
+  - shortcode = Shortcode Output.
+  - sermon_search_results
+  - series_search_results
+* shortcodes-search\class-series-search-run.php - GCSS_Series_search_Run extends GCSS_Series_Run.
+  - __construct
+  - get_search_results
+  - get_initial_query_args
+  - get_pagination
+  - get_wrap_classes
+  - augment_terms
+  - orderby_post_date
+* shortcodes-search\class-sermon-search-run.php = GCSS_Sermons_Search_Run extends GCSS_Sermons_Run.
+  - __construct
+  - get_search_results
+  - filter_sermon_args
+  - get_initial_query_args
+  - get_pagination
+  - get_wrap_classes
+* shortcodes-search\class-shortcode.php = GCS_Shortcodes_Sermon_Search extends GCS_Shortcodes_Base
+  - __construct
