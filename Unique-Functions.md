@@ -29,6 +29,11 @@ These are unique functions to the Liquid Messages plugin. This does not include 
   - (abstract function) hooks = Initiate our hooks.
   - new_cmb2 = Wrapper for new_cmb2_box.
   - __get = Magic getter for our object.
+* includes\post-types\class-sermons.php
+  - __construct = Registers custom post type of Sermon.
+  - hooks = Initiates our hooks, in this case: cmb2_admin_init, cmb2_override_excerpt_meta_value, cmb2_override_excerpt_meta_save, and admin_init
+    - It also applies the gc_do_sermon_series_fallback_image filter and the gc_display_future_sermsons filter (sp), the latter allows future posts to be displayed.
+  - admin_hooks = Adds in dbx_post_advanced/remove_default_boxes_for_sermons, manage_edit-{$this->post_type()}_columns, manage_edit-{$this->post_type()}_sortable_columns, posts_clauses/columns_sort_func, wp_ajax_check_sermon_duplicate_video/check_sermon_duplicate_video, wp_ajax_nopriv_check_sermon_duplicate_video/check_sermon_duplicate_video.
 
 !We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
 !!We may also look at deprecating this functionality since we use Additional Resources.
