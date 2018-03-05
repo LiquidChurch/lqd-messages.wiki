@@ -36,3 +36,10 @@ These functions are found in \includes\taxonomies
   - augment_speaker_info = Takes a user ID and augments a speaker message object with user data if a related user exists.
   - maybe_use_avatar
   - augment_speaker_info_with_staff_info = Takes a staff member post ID and augments a speaker term object with staff data.
+* class-series.php
+  - __construct = Register Sermon Series Taxonomy.
+  - hooks = Initiate our hooks, currently cmb2_admin_init.
+  - fields = Add custom fields to the Custom Taxonomy.
+* class-scripture.php
+  - __construct = Register Scriptures taxonomy.
+  - hooks = Initiate our hooks (currently there are none).
