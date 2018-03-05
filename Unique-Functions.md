@@ -1,11 +1,16 @@
 These are unique functions to the Liquid Messages plugin. This does not include wrapper functions (functions that wrap built-in WP functionality under a different name).
 
 * functions.php
-  - gc_get_sermon_post = Returns a specific message post.
+  - gc_get_sermon_post = Returns a specific message post, that is a GCS_Sermon_Post object from post object or ID.
   - gc_get_sermon_series_info = Returns a specific series taxonomy item.
   - gc_get_sermon_speaker_info = Returns a specific speaker taxonomy item.
-  - gc_get_sermon_related_links = Returns the links related to a specific message post.
+  - gc_get_sermon_related_links = Returns the links related to a specific message post.!!
+  - is_array_empty = Checks if an array is empty.
+  - gc_get_sermon_video_player = Returns the message video attached to a specific message post.
+  - gc_get_sermon_audio_player = Returns the audio message attached to a specific message post.!
 
+!We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
+!!We may also look at deprecating this functionality since we use Additional Resources.
 
 * series_image = Get the series image.
 * get_speakers = Get all speakers for this message.
@@ -15,12 +20,6 @@ These are unique functions to the Liquid Messages plugin. This does not include 
 * get_others_in_series = Return other messages in series.
 * get_others_by_speaker = Return other messages by same speaker.
 * init_taxonomy = Initiates the taxonomy.
-* gc_get_sermon_post = Gets a GCS_Sermon_Post object from post object or ID.
-* gc_get_sermon_series_info = Gets info for a series attached to the message.
-* gc_get_sermon_speaker_info = Gets info for a speaker attached to the message.
-* gc_get_sermon_related_links = Gets related links output for the message.
-* gc_get_sermon_video_player = Gets video player for the message.
-* gc_get_sermon-audio_player = Gets audio player for the message.
 * gc_search_get_next_results_link = Gets next search results page link when using search widget.
 * gc_search_get_previous_results_link = Gets previous search results page link when using search widget.
 * gc__get_arg = Helper function for getting $E_GET values w/optional default value.
