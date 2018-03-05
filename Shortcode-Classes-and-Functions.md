@@ -113,3 +113,37 @@ These files are found in the \includes\shortcodes folder.
   - get_wrap_classes
 * shortcodes-series\class-shortcode = GCS_Shortcode_Series extends GCS_Shortcodes_Base.
   - __construct
+* shortcodes-sermons\class-admin.php = GCSS_Sermons_Admin extends GCS_Shortcodes_Admin_Base.
+  - __construct
+  - js_button_data
+  - fields
+  - return_taxonomy_term_id_only
+* shortcodes-sermons\class-run.php = GCSS_Sermons_Run extends GCS_Shortcodes_Run_Base.
+  - __construct
+  - shortcode
+  - map_related_term_args
+  - get_initial_query_args
+  - map_sermon_args
+  - get_pagination
+  - get_wrap_classes
+* shortcodes-sermons\class-shortcode.php = GCS_Shortcodes_Sermons extends GCS_Shortcodes_Base.
+  - __construct
+* shortcodes-sermons\class-shortcode-recent-sermon.php = GCS_Shortcodes_Sermons extends GCS_Shortcodes_Base.
+  - __construct
+* shortcodes-sermons\class-shortcode-recent-sermon-admin.php = GCS_Shortcodes_Sermon_Admin extends GCS_Shortcodes_Admin_Base.
+  - js_button_data
+  - fields
+* shortocodes-sermons\class-shortcode-recent-sermon-run.php = GCS_Shortcodes_Sermon_Run extends GCS_Shortcodes_Run_Base.
+  - shortcode
+  - _shortcode
+  - do_scripts
+  - inline_style
+  - map_sermon_args
+* shortcodes-video-player\class-shortcode.php = Multiple classes.
+  - GCS_Shortcodes_Video_Player extends GCS_Shortcodes_Base.
+    - __construct
+  - GCS_Shortcodes_Video_Player_Run extends GCS_Shortcodes_Run_Base.
+    - shortcode = Returns gc_get_sermon_video_player.
+  - GCS_Shortcodes_Video_Player_Admin extends GCS_Recent_Admin_Base.
+    - js_button_data
+    - fields
