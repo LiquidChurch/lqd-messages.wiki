@@ -86,6 +86,23 @@ These are unique functions to the Liquid Messages plugin. This does not include 
   - __isset = Magic isset checker for our object.
   - translate_property = Allow some variations on the object __getter
 * includes\class-style-loader.php
+  - __construct = HTML view template loader constructor.
+  - load = Loads the view and outputs it.
+  - format_css_tag = Minifies css and wraps in style tag.
+  - get_template = Gets a rendered HTMl view with the given arguments and returns the view's contents.
+  - output_template = Render an HTML view with the given arguments and output the view's contents.
+* class-template-loader.php
+  - __construct = HTML view template loader constructor.
+  - load = Loads the view and outputs it.
+  - locate_template = Retrieve the name of the highest priority template file that exists.
+  - _locate = Searches for templates in (1) child theme, (2) parent theme, (3) this plugin.
+  - get = Get one of the $args values.
+  - output = Output one of the $args values.
+  - maybe_output = Conditionally output one of the $args values, if the value (or another one specified) exists.
+  - __toString = Magic method to fetch the rendered view when calling the call as a string.
+  - get_template = Get a rendered HTML view with the given arguments and return the view's contents.
+  - output_template = Render an HTML view with the given arguments and output the view's contents.
+  
 
 !We may want to deprecate this functionality, since we use additional resources instead. Alternatively, we could combine this with gc_get_sermon_video_player and add a parameter to specific whether video or audio is requested.
 !!We may also look at deprecating this functionality since we use Additional Resources.
