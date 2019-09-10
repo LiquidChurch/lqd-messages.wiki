@@ -38,6 +38,7 @@ Our sermon class inherits from GCS_Post_Types_Base which in turn inherits from C
 * Default WP_Query Args: $query_args
 
 ## Objects
+* $sermon
 
 ## Methods
 * __construct
