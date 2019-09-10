@@ -27,6 +27,52 @@ Our base class is GC_Sermons_Plugin. An instance is created using $single_instan
 * init
 * __get
 
+# Wrapper for WP_Post
+WP_Post is wrapped by GCS_Sermon_Post.
+
+## Properties
+* WP Post: $post
+* Media Data = $media
+* Image Data = $images
+* Series Terms = $series
+* Scripture Terms = $scripture
+* Single Series Term = $single_series
+* Single Series Term = $single_series
+* Speakers Term = $speakers
+* Single Speaker Term = $speaker
+* Topic Terms = $topics
+* Tag Terms = $tags
+
+## Objects
+
+## Methods
+* __construct
+* init_media
+* add_media_type
+* get_video_player
+* permalink - wrapper for get_permalink
+* title - wrapper for get_the_title
+* loop_excerpt - wrapper for the_excerpt
+* featured_image - wrapper for get_the_post_thumbnail
+* featured_image_id - wrapper for get_post_thumbnail_id
+* series_image
+* get_speakers
+* get_speaker
+* get_series
+* get_scriptures
+* get_others_in_series
+* get_others_by_speaker
+* series - wrapper for get_the_terms
+* scripture - wrapper for get_the_terms
+* speakers - wrapper for get_the_terms
+* topics - wrapper for get_the_terms
+* tags - wrapper for get_the_terms
+* init_taxonomy
+* get_meta - wrapper for get_post_meta
+* __get
+* __isset
+* translate_property
+
 # Sermon Class
 Our sermon class inherits from GCS_Post_Types_Base which in turn inherits from CPT_Core.
 
@@ -67,18 +113,3 @@ Our sermon class inherits from GCS_Post_Types_Base which in turn inherits from C
 * get_many
 * most_recent_with_taxonomy
 * find_sermon_with_taxonomy
-
-* WP_Post = $post
-
-For Message Posts:
-
-* Media Data = $media
-* Image Data = $images
-* Series Terms = $series
-* Scripture Terms = $scripture
-* Single Series Term = $single_series
-* Single Series Term = $single_series
-* Speakers Term = $speakers
-* Single Speaker Term = $speaker
-* Topic Terms = $topics
-* Tag Terms = $tags
