@@ -26,82 +26,72 @@ You can get an instance of this class using the `gc_get_sermon_post( $post_id )`
 `$excerpt = $sermon->loop_excerpt();`
 
 # Get the Featured Image for Sermon
-`$featured_image = $sermon->featured_image( $size = 'full', $attr = '' );
+`$featured_image = $sermon->featured_image( $size = 'full', $attr = '' );`
 
-- $size - Optional. Image size to use; accepts any valid image size or an array of width and height values in pixels.
-- $attr - Option. Query string or array of attributes.
+- `$size` - Optional. Image size to use; accepts any valid image size or an array of width and height values in pixels.
+- `$attr` - Option. Query string or array of attributes.
 
-# 
+# Get the Series Image
+`$series_image = $sermon->series_image( $size = 'full', $attr = '' );`
 
-Wrapper for get_post_thumbnail_id
+- Uses same parameters as above.
 
-    Returns: Post thumbnail ID or empty string.
+# Get Single Speaker for This Sermon
+`$speaker = $sermon->get_speaker( $args = array() );`
 
-$featured_image_id = $sermon->featured_image_id();
+- `$args` = Passed to `GCS_Taxonomies_Base::get()`.
 
-Get the series image.
+# Get Single Series for This Sermon
+`$sermon = $sermon->get_series( $args = array() );`
 
-    $size Param: Optional. Image size to use. Accepts any valid image size, or an array of width and height values in pixels (in that order). Default 'full'.
-    $attr Param: Optional. Query string or array of attributes. Default empty.
-    Returns: The series image tag.
+- `$args` = Same as above.
 
-$series_image = $sermon->series_image( $size = 'full', $attr = '' );
+# Get other Sermons in the Same Series
+`$others_in_series = $sermon->get_others_in_series( $args = array() );`
 
-Get single speaker for this sermon
+- `$args` - Array of `WP_Query` arguments.
 
-    $args Param: to pass to GCS_Taxonomies_Base::get()
-    Returns: Speaker term object.
+- Returns: `WP_Query` instance.
 
-$speaker = $sermon->get_speaker( $args = array() );
+# Get Other Sermons by the Same Speaker.
+`$others_by_speaker = $sermon->get_others_by_speaker( $args = array() );`
 
-Get single series for this sermon
+- `$args` - Array of `WP_Query` arguments.
 
-    $args Param: to pass to GCS_Taxonomies_Base::get()
-    Returns: Series term object.
+- Returns: `WP_Query` instance.
 
-$series = $sermon->get_series( $args = array() );
+# Get Series Terms (Wrapper)
 
-Get other sermons in the same series.
+`$series = $sermon->series();`
 
-    $args Param: Array of WP_Query arguments.
-    Returns: WP_Query instance if successful.
+- Wraps: `get_the_terms`
+- Returns: Array of series terms
 
-$others_in_series = $sermon->get_others_in_series( $args = array() );
+# Get Speakers (Wrapper)
 
-Get other sermons by the same speaker.
+`$speakers = $sermon->speakers();`
 
-    $args Param: Array of WP_Query arguments.
-    Returns: WP_Query instance if successful.
+- Wraps: `get_the_terms`
+- Returns: Array of speaker terms
 
-$others_by_speaker = $sermon->get_others_by_speaker( $args = array() );
+# Get Topic Taxonomy (Wrapper)
 
-Wrapper for get_the_terms for the series taxonomy
+`$topics = $sermon->topics();`
 
-    Returns: Array of series terms
+- Wraps: `get_the_terms`
+- Returns: Array of topic terms
 
-$series = $sermon->series();
+# Get Tag Taxonomy (Wrapper)
 
-Wrapper for get_the_terms for the speaker taxonomy
+`$tags = $sermon->tags();`
 
-    Returns: Array of speaker terms
+- Wraps: `get_the_terms`
+- Returns: Array of tag terms
 
-$speakers = $sermon->speakers();
+# Get Sermon Meta (Wrapper)
 
-Wrapper for get_the_terms for the topic taxonomy
+`$meta = $sermon->get_meta( $key );`
 
-    Returns: Array of topic terms
-
-$topics = $sermon->topics();
-
-Wrapper for get_the_terms for the tag taxonomy
-
-    Returns: Array of tag terms
-
-$tags = $sermon->tags();
-
-Wrapper for get_post_meta
-
-    $key Param: Meta key
-    Returns: Value of post meta
-
-$meta = $sermon->get_meta( $key );
+- `$key` - Required. Key of desired meta data.
+- Wraps: `get_post_meta`
+- Returns: Value of sermon meta
